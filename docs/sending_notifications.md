@@ -26,7 +26,7 @@ SHA256(fromHexToBytes(adf9650cd3c04b5523a93fb847ea6645))
 ```
 From the example token, we get a routing token of
 ```
-ffe6d6ebf6b0acc38bfc0793ac8989b95c39238586cb645d1b4df9253ba6ac4b
+14ac827d899e0dee8c90c2d3061045ef249b00667e05d3a00cbcc7825d4b8831
 ```
 
 ## Sending a notification
@@ -45,7 +45,7 @@ With this, you should send a POST request to that server, as `{http_addr}/send`.
             "sound": "default"
         }
 	},
-	"routing_key": "ffe6d6ebf6b0acc38bfc0793ac8989b95c39238586cb645d1b4df9253ba6ac4b",
+	"routing_key": "14ac827d899e0dee8c90c2d3061045ef249b00667e05d3a00cbcc7825d4b8831",
 	"server_address": "preloading.dev"
 ```
 
@@ -62,7 +62,7 @@ The `routing_key` and `server_address` should be from the getting the routing in
 		"ciphertext": null,
 		"data_type": "",
 		"iv": null,
-		"routing_key": "ffe6d6ebf6b0acc38bfc0793ac8989b95c39238586cb645d1b4df9253ba6ac4b",
+		"routing_key": "14ac827d899e0dee8c90c2d3061045ef249b00667e05d3a00cbcc7825d4b8831",
 		"server_address": "preloading.dev",
 		"topic": ""
 	},
@@ -105,7 +105,7 @@ After obtaining your token, you should send off the data through the same endpoi
     "data_type":"json", // can also be `plist` if you encoded it with that.
     "is_encrypted":true,
 
-	"routing_key": "ffe6d6ebf6b0acc38bfc0793ac8989b95c39238586cb645d1b4df9253ba6ac4b",
+	"routing_key": "14ac827d899e0dee8c90c2d3061045ef249b00667e05d3a00cbcc7825d4b8831",
 	"server_address": "preloading.dev"
 }
 ```
